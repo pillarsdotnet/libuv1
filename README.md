@@ -68,7 +68,7 @@ already there and is not treated as an error.
 ## Installing
 
 The registry is an apt source inside the build containers; see
-`kubuntu_bootstrap_ansible/roles/sources`. The packages are
+`bobbalisa_public/roles/sources`. The packages are
 `libuv1t64`, `libuv1-dev` and `libuv1-doc`.
 
 ## Branches
