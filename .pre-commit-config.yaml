@@ -19,7 +19,11 @@
 # Measured 2026-12-05: the hook rewrote eleven lines of a patch on staging,
 # and 45 of 300 patch files in these repositories already carry a
 # zero-length hunk line.
-exclude: \.(patch|diff)$
+# ...and the two patches here whose names carry NO extension,
+# skip-multicast-test and fix-thread-priority-test, which an
+# extension match silently misses. Both were damaged before this
+# was widened. Match the directory, not the filename.
+exclude: ^debian/patches/|\.(patch|diff)$
 
 default_install_hook_types:
   - pre-commit
